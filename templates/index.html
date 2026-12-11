@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center gx-4 gy-5">
+      <div class="col-lg-6 hero-copy">
+        <h1>Check password<br>strength.</h1>
+        <p>See how a fictional sample scores against five common password rules and find out which ones it meets.</p>
+        <a class="btn btn-accent" href="{{ url_for('checker') }}">Open the checker <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        <div class="hero-note"><i class="bi bi-info-circle" aria-hidden="true"></i> Use fictional samples only.</div>
+      </div>
+      <div class="col-lg-6">
+        <figure class="hero-visual">
+          <figcaption class="visual-caption"><span></span> Worked example</figcaption>
+          <div class="example-card">
+            <div class="example-label"><span class="example-icon"><i class="bi bi-shield-check" aria-hidden="true"></i></span> Sample strength</div>
+            <div class="example-value">Strong</div>
+          <p class="example-summary">5 of 5 checks passed</p>
+          <div class="example-bars" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="example-detail"><code>Maple!Orbit42</code><span>Fictional sample</span></div>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="container how-section" aria-labelledby="how-title">
+  <h2 id="how-title">How it works</h2>
+  <div class="row g-3">
+    <div class="col-md-4">
+      <article class="step-card">
+        <span class="tile-icon"><i class="bi bi-keyboard" aria-hidden="true"></i></span>
+        <h3>Make up a sample</h3>
+        <p>Enter a fictional password, such as Maple!Orbit42.</p>
+      </article>
+    </div>
+    <div class="col-md-4">
+      <article class="step-card">
+        <span class="tile-icon"><i class="bi bi-list-check" aria-hidden="true"></i></span>
+        <h3>Run five checks</h3>
+        <p>PassGuard checks length, uppercase and lowercase letters, a number, and a symbol.</p>
+      </article>
+    </div>
+    <div class="col-md-4">
+      <article class="step-card">
+        <span class="tile-icon"><i class="bi bi-bar-chart" aria-hidden="true"></i></span>
+        <h3>Read your score</h3>
+        <p>See the rating and which rules your sample met.</p>
+      </article>
+    </div>
+  </div>
+</section>
+{% endblock %}
